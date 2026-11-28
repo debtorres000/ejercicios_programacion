@@ -72,11 +72,8 @@ while True:
     print("\nSistema de calificaciones de un grupo")
     print("1. Registrar a un alumno")
     print("2. Salir")
-    try:
+
         opc = int(input("SELECCIONE: "))
-    except ValueError:
-        print("Opción no válida.")
-        continue
 
     if opc == 1:
         registrar_estudiante()
