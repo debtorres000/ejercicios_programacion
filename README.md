@@ -73,10 +73,5 @@ def registrar_estudiante():
     guardar_alumno(lista)
     print("El alumno fue registrado con éxito.")
 ```
-while True:
-    print("\nSistema de calificaciones de un grupo")
-    print("1. Registrar a un alumno")
-    print("2. Salir")
-ARCHIVO = "registro.txt"
 
 
