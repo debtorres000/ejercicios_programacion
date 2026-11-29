@@ -72,6 +72,15 @@ def registrar_estudiante():
     lista.append(nuevo_alumno)
     guardar_alumno(lista)
     print("El alumno fue registrado con éxito.")
+def consultar_estudiantes():
+    lista = leer_lista()
+    print("REGISTRO COMPLETO DE ESTUDIANTES\n")
+    if len(lista)==0:
+        print("No hay productos registrados.")
+    else:
+        print("MATRICULA || NOMBRE || CALIFICACIONES || PROMEDIO || ESTATUS")
+        for registro in lista:
+            print(registro)
 ```
 ```python
 def buscar_estudiante():
