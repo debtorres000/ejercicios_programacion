@@ -87,20 +87,6 @@ def buscar_estudiante():
     print("\n--- Buscar estudiante---")
     matricula_buscar = input("Ingresa la matrícula del estudiante: ").upper()
 
-    matriz = []
-    with open(ARCHIVO, "r") as archivo:
-        for linea in archivo:
-            datos = linea.strip().split(",")
-            fila = [
-                datos[0],
-                datos[1],
-                float(datos[2]),
-                float(datos[3]),
-                float(datos[4]),
-                float(datos[5]),
-                datos[6],
-            ]
-            matriz.append(fila)
 
     encontrado = False
     for i in range(len(matriz)):
