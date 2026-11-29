@@ -124,7 +124,7 @@ def actualizar_calificaciones():
     print("\n--- Actualizar calificaciones ---")
     matricula_buscar = input(
         "Ingresa la matrícula del estudiante a actualizar: "
-    )
+    ).upper()
 
     matriz = []
     with open(ARCHIVO, "r") as archivo:
