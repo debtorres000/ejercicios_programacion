@@ -164,9 +164,9 @@ def actualizar_calificaciones():
 
             promedio = round((p1 + p2 + p3) / 3, 2)
             if promedio >= 6.0:
-                estatus = "Aprobado"
+                estatus = "APROBADO"
             else:
-                estatus = "No aprobado"
+                estatus = "NO APROBADO"
 
             matriz[i][2] = p1
             matriz[i][3] = p2
