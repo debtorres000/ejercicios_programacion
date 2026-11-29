@@ -86,8 +86,7 @@ def consultar_estudiantes():
 def buscar_estudiante():
     print("\n--- Buscar estudiante---")
     matricula_buscar = input("Ingresa la matrícula del estudiante: ").upper()
-
-
+    matriz=leer_lista()
     encontrado = False
     for i in range(len(matriz)):
         if matriz[i][0] == matricula_buscar:
