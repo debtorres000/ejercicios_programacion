@@ -85,7 +85,7 @@ def consultar_estudiantes():
 ```python
 def buscar_estudiante():
     print("\n--- Buscar estudiante---")
-    matricula_buscar = input("Ingresa la matrícula del estudiante: ")
+    matricula_buscar = input("Ingresa la matrícula del estudiante: ").upper()
 
     matriz = []
     with open(ARCHIVO, "r") as archivo:
